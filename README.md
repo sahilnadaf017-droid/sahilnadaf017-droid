@@ -28,4 +28,4 @@ I'm passionate about technology and software development. I enjoy learning progr
 🔗 Connect With Me
 
 - LinkedIn: "Sahil Nadaf" (https://www.linkedin.com/in/sahil-nadaf-295509419/)
-- Email: "sahilnadaf017@gmail.com" (mailto:sahilnadaf017@gmail.com)
+- Email: "sahilnadaf017@gmail.com"
