@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Sahil Nadaf 👋
 
-<!--
-**sahilnadaf017-droid/sahilnadaf017-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Final Year Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm passionate about technology and software development. I enjoy learning programming and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+- Python
+- Java
+- HTML & CSS
+- JavaScript
+- MS Excel
+
+Currently Working On
+
+- Improving programming fundamentals
+- Building Python projects
+- Developing problem-solving skills
+
+Career Interests
+
+- Software Development
+- IT Support
+- Technical Support
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sahil-nadaf-295509419/
