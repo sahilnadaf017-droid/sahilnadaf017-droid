@@ -2,9 +2,9 @@ Hi, I'm Sahil Nadaf 👋
 
 BCA Final Year Student | Aspiring Software Developer
 
-I'm passionate about technology and software development. I enjoy learning programming and building practical projects.
+I'm passionate about technology and software development. I enjoy learning programming, exploring new technologies, and building practical projects.
 
-Technical Skills
+💻 Technical Skills
 
 - Python
 - Java
@@ -12,18 +12,20 @@ Technical Skills
 - JavaScript
 - MS Excel
 
-Currently Working On
+🚀 Currently Working On
 
 - Improving programming fundamentals
 - Building Python projects
 - Developing problem-solving skills
+- Learning software development
 
-Career Interests
+🎯 Career Interests
 
 - Software Development
 - IT Support
 - Technical Support
 
-Connect With Me
+🔗 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/sahil-nadaf-295509419/
+- LinkedIn: "Sahil Nadaf" (https://www.linkedin.com/in/sahil-nadaf-295509419/)
+- Email: "sahilnadaf017@gmail.com" (mailto:sahilnadaf017@gmail.com)
